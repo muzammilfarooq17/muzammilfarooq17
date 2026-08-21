@@ -151,7 +151,7 @@ const muzammil = {
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/39d353/muzammilfarooq17" alt="Muzammil's GitHub Contribution Chart" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muzammilfarooq17&bg_color=000000&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%" alt="Muzammil's GitHub Contribution Graph" />
 
 </div>
 
