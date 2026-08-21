@@ -109,11 +109,20 @@ const muzammil = {
 
 ## 📊 GitHub Stats
 
+<!--
+  FIX #3: streak-stats.demolab.com has a known recurring downtime
+  issue (see DenverCoder1/github-readme-streak-stats community
+  reports — it intermittently stops loading for no config reason).
+  Switched to the github-readme-streak-stats-eight.vercel.app mirror,
+  which is the alternative other users confirm stays up when demolab
+  is down. Trophies removed per request.
+-->
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=muzammilfarooq17&show_icons=true&count_private=true&title_color=38bdf8&text_color=ffffff&icon_color=38bdf8&bg_color=0d1117&hide_border=true&border_radius=8" height="165" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=muzammilfarooq17&show_icons=true&count_private=true&rank_icon=github&title_color=ff2d2d&text_color=ffffff&icon_color=ff2d2d&bg_color=000000&border_color=ff2d2d&hide_border=false&border_radius=10" height="165" alt="GitHub Stats" />
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muzammilfarooq17&layout=compact&title_color=38bdf8&text_color=ffffff&bg_color=0d1117&hide_border=true&border_radius=8&langs_count=6" height="165" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=muzammilfarooq17&layout=donut&title_color=ff2d2d&text_color=ffffff&bg_color=000000&border_color=ff2d2d&hide_border=false&border_radius=10&langs_count=6" height="165" alt="Top Languages" />
 
 </div>
 
@@ -121,7 +130,7 @@ const muzammil = {
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muzammilfarooq17&stroke=38bdf8&background=0d1117&ring=06b6d4&fire=ff6b6b&currStreakNum=ffffff&currStreakLabel=38bdf8&sideNums=ffffff&sideLabels=ffffff&dates=888888&hide_border=true&border_radius=8" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=muzammilfarooq17&stroke=ff2d2d&background=000000&ring=ff2d2d&fire=ff0000&currStreakNum=ffffff&currStreakLabel=ff2d2d&sideNums=ffffff&sideLabels=ffffff&dates=888888&hide_border=true&border_radius=10" alt="GitHub Streak" />
 
 </div>
 
@@ -142,7 +151,7 @@ const muzammil = {
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/38bdf8/muzammilfarooq17" alt="Muzammil's GitHub Contribution Chart" width="100%" />
+<img src="https://ghchart.rshah.org/39d353/muzammilfarooq17" alt="Muzammil's GitHub Contribution Chart" width="100%" />
 
 </div>
 
