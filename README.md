@@ -129,11 +129,26 @@ const muzammil = {
 
 ## 📈 Contribution Graph
 
+<!--
+  FIX: github-readme-activity-graph.vercel.app frequently throws
+  "Failed to retrieve contributions" because it's a shared public
+  instance that hits GitHub's API rate limit. Swapped to
+  ghchart.rshah.org below, which is far more reliable since it just
+  renders your public contribution SVG with no server-side API calls
+  to fail. If you'd rather keep the fuller-featured area graph, try
+  the alternate mirror also commented below, or self-host your own
+  instance with your own GitHub token (most reliable long-term fix).
+-->
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muzammilfarooq17&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://ghchart.rshah.org/38bdf8/muzammilfarooq17" alt="Muzammil's GitHub Contribution Chart" width="100%" />
 
 </div>
+
+<!-- Alternate mirror if you want the original style back:
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muzammilfarooq17&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+-->
 
 ---
 
